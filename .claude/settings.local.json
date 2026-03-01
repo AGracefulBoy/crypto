@@ -1,0 +1,18 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(uv init:*)",
+      "Bash(uv venv:*)",
+      "Bash(uv sync:*)",
+      "Bash(/Users/zhouguobing/Documents/project/python/crypto/.venv/bin/python:*)",
+      "Bash(git add:*)",
+      "Bash(git rm:*)",
+      "Bash(git commit:*)",
+      "Bash(git remote:*)",
+      "Bash(git push:*)",
+      "Bash(ssh:)",
+      "Bash(gh auth:*)",
+      "Bash(git:*)"
+    ]
+  }
+}
